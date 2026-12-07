@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Đinh Liêm Thanh - T thanh. Hồ sơ cá nhân và tài khoản TikTok chính chủ @user332382700.">
+<title>Đinh Liêm Thanh | Official Profile</title>
+<style>
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #0b1020;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+main {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #182239;
+  border-radius: 18px;
+}
+h1 { font-size: 34px; }
+p { line-height: 1.7; color: #d5dbea; }
+a {
+  display: inline-block;
+  padding: 13px 22px;
+  background: #72d6ce;
+  color: #102027;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>ĐINH LIÊM THANH</h1>
+<p><strong>OFFICIAL PERSONAL PROFILE</strong></p>
+<p>Tên hiển thị: T thanh</p>
+<p>Lĩnh vực: Giải trí và mạng xã hội.</p>
+<h2>Giới thiệu</h2>
+<p>Chào mừng bạn đến với hồ sơ trực tuyến của Đinh Liêm Thanh. Đây là nơi giới thiệu thông tin cá nhân công khai và các liên kết mạng xã hội chính thức.</p>
+<h2>TikTok chính chủ</h2>
+<p>@user332382700</p>
+<a href="https://www.tiktok.com/@user332382700">XEM TIKTOK</a>
+</main>
+</body>
+</html>
